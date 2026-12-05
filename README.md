@@ -33,7 +33,7 @@ A C++/OpenGL rendering project focused on wet-surface materials. Implements Cook
 #### Pragma-Engine: Multithreaded SDF Ray Marcher
 
 <a href="resources/MandelBulb.mp4">
-  <img width="500" alt="Mandelbulb fractal rendered with Pragma-Engine" src="resources/MandelBulb.png" />
+  <img width="500" alt="Mandelbulb fractal rendered with Pragma-Engine" src="resources/MandelBulb.gif" />
 </a>
 
 A C++17 CPU ray marcher for signed distance field scenes, featuring procedural fractals, depth-based shading, and tiled multithreaded rendering. Explores CPU parallelization through dynamic work distribution across worker threads.
