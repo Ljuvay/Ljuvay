@@ -21,7 +21,7 @@ Computer science student at Clemson University (B.S., expected May 2027, minor i
 A personal project: a custom C++/OpenGL engine with a forward rendering pipeline, Blinn-Phong lighting, shadow mapping, and chunk-based terrain with height-based texture blending.
 
 [Code](https://github.com/Ljuvay/TEngine) · [Dev logs](https://www.youtube.com/@Luvayy/featured)
-
+<!--
 #### Rain Engine: Physically Based Rendering
 
 <img width="500" alt="Wet and dry lion statue rendering" src="resources/Lions.png" />
@@ -29,7 +29,7 @@ A personal project: a custom C++/OpenGL engine with a forward rendering pipeline
 A C++/OpenGL rendering project focused on wet-surface materials. Implements Cook-Torrance PBR with GGX distribution, Smith geometry, Schlick Fresnel, normal mapping, ambient occlusion, and a real-time ImGui scene editor. Includes a thin-film approximation for wet surfaces.
 
 [Code](https://github.com/Ljuvay/Rain-Engine)
-
+-->
 #### Pragma-Engine: Multithreaded SDF Ray Marcher
 
 <a href="resources/MandelBulb.mp4">
